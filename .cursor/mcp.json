@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "my-weather-server": {
+      "command": "npx",
+      "args": [
+        "-y", 
+        "tsx", 
+        "your-absolute-path/main.ts"
+      ]
+    }
+  }
+}
